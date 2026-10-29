@@ -85,4 +85,11 @@ public class MaquinaExpendedoraSimple {
     public void setPrecioBillete(int precioDelBillete) {
         precioBillete = precioDelBillete;
     }
+    
+    /**
+     * Permite reducir el precio del billete introduciendo un descuento
+     */
+    public void reducirPrecioBillete(int descuentoPrecioBillete) {
+        precioBillete = precioBillete - descuentoPrecioBillete;
+    }
 }
