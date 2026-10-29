@@ -78,4 +78,11 @@ public class MaquinaExpendedoraSimple {
     public int getTotalDineroAcumulado() {
         return totalDineroAcumulado;
     }
+    
+    /**
+     * Permite cambiar el precio del billete al valor introducido como parámetro
+     */
+    public void setPrecioBillete(int precioDelBillete) {
+        precioBillete = precioDelBillete;
+    }
 }
