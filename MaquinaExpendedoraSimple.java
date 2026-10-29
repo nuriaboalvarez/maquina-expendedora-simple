@@ -30,8 +30,7 @@ public class MaquinaExpendedoraSimple {
         balanceClienteActual = 0;
         totalDineroAcumulado = 0;
         estacionOrigen = "León";
-        estacionDestino = destino;
-        
+        estacionDestino = destino; 
     }
 
     /**
@@ -71,5 +70,12 @@ public class MaquinaExpendedoraSimple {
         totalDineroAcumulado = totalDineroAcumulado + balanceClienteActual;
         // Queda preparada para el proximo cliente
         balanceClienteActual = 0;
+    }
+    
+    /**
+     * Devuelve el total de dinero acumulado en la máquina desde su último vaciado
+     */
+    public void getTotalDineroAcumulado() {
+        totalDineroAcumulado = totalDineroAcumulado + balanceClienteActual;
     }
 }
