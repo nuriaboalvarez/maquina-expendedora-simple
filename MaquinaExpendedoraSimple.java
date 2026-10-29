@@ -75,7 +75,7 @@ public class MaquinaExpendedoraSimple {
     /**
      * Devuelve el total de dinero acumulado en la máquina desde su último vaciado
      */
-    public void getTotalDineroAcumulado() {
-        totalDineroAcumulado = totalDineroAcumulado + balanceClienteActual;
+    public int getTotalDineroAcumulado() {
+        return totalDineroAcumulado;
     }
 }
