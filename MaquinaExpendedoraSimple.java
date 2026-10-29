@@ -92,4 +92,13 @@ public class MaquinaExpendedoraSimple {
     public void reducirPrecioBillete(int descuentoPrecioBillete) {
         precioBillete = precioBillete - descuentoPrecioBillete;
     }
+    
+    /**
+     * Permite extraer todo el dinero que haya acumulado en la máquina desde su último vaciado
+     */
+    public void vaciarDepositoDinero() {
+        if (balanceClienteActual == 0) {
+            totalDineroAcumulado = 0;
+        }
+    }
 }
